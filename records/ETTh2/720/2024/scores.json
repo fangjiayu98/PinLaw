@@ -1,0 +1,13 @@
+{
+  "dataset": "ETTh2",
+  "L": 96,
+  "H": 720,
+  "seed": 2024,
+  "epochs": 32,
+  "train_windows": 7825,
+  "windows": 2161,
+  "first_origin": 11520,
+  "last_origin": 13680,
+  "mse": 0.4140798886854586,
+  "mae": 0.4382958604469396
+}

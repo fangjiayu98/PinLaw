@@ -1,0 +1,13 @@
+{
+  "dataset": "Electricity",
+  "L": 96,
+  "H": 192,
+  "seed": 2022,
+  "epochs": 32,
+  "train_windows": 18125,
+  "windows": 5070,
+  "first_origin": 21043,
+  "last_origin": 26112,
+  "mse": 0.14617326200950387,
+  "mae": 0.24111197484254995
+}

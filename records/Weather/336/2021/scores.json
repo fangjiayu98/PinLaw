@@ -1,0 +1,13 @@
+{
+  "dataset": "Weather",
+  "L": 288,
+  "H": 336,
+  "seed": 2021,
+  "epochs": 32,
+  "train_windows": 36263,
+  "windows": 10205,
+  "first_origin": 42156,
+  "last_origin": 52360,
+  "mse": 0.2406438550848085,
+  "mae": 0.26870864239937725
+}

@@ -1,0 +1,8 @@
+/results/
+/.pinlaw-env/
+__pycache__/
+*.py[cod]
+/checkpoints/
+/stats/
+/data/*.npz
+*.partial

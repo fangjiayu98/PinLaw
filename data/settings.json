@@ -1,0 +1,65 @@
+{
+  "ETTh1": {
+    "file": "ETTh1.csv",
+    "rows": 14400,
+    "channels": 7,
+    "train": 8640,
+    "first": 11520,
+    "L": 96,
+    "period": 24
+  },
+  "ETTh2": {
+    "file": "ETTh2.csv",
+    "rows": 14400,
+    "channels": 7,
+    "train": 8640,
+    "first": 11520,
+    "L": 96,
+    "period": 24
+  },
+  "ETTm1": {
+    "file": "ETTm1.csv",
+    "rows": 57600,
+    "channels": 7,
+    "train": 34560,
+    "first": 46080,
+    "L": 96,
+    "period": 96
+  },
+  "ETTm2": {
+    "file": "ETTm2.csv",
+    "rows": 57600,
+    "channels": 7,
+    "train": 34560,
+    "first": 46080,
+    "L": 96,
+    "period": 96
+  },
+  "Weather": {
+    "file": "Weather.csv",
+    "rows": 52696,
+    "channels": 21,
+    "train": 36886,
+    "first": 42156,
+    "L": 288,
+    "period": 144
+  },
+  "Electricity": {
+    "file": "Electricity.csv",
+    "rows": 26304,
+    "channels": 321,
+    "train": 18412,
+    "first": 21043,
+    "L": 96,
+    "period": 24
+  },
+  "Exchange": {
+    "file": "Exchange.csv",
+    "rows": 7588,
+    "channels": 8,
+    "train": 5311,
+    "first": 6070,
+    "L": 96,
+    "period": 7
+  }
+}

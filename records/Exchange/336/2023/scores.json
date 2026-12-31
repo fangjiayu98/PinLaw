@@ -1,0 +1,13 @@
+{
+  "dataset": "Exchange",
+  "L": 96,
+  "H": 336,
+  "seed": 2023,
+  "epochs": 32,
+  "train_windows": 4880,
+  "windows": 1183,
+  "first_origin": 6070,
+  "last_origin": 7252,
+  "mse": 0.23514585150461464,
+  "mae": 0.3616630260673981
+}
